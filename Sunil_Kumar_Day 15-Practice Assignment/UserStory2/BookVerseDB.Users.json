@@ -1,0 +1,16 @@
+[{
+  "_id": 1,
+  "name": "Rahul Sharma",
+  "email": "rahul@gmail.com",
+  "joinDate": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  }
+},
+{
+  "_id": 2,
+  "name": "Priya Singh",
+  "email": "priya@gmail.com",
+  "joinDate": {
+    "$date": "2026-03-20T00:00:00.000Z"
+  }
+}]

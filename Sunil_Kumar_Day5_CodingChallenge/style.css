@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: red;
+}
+
+#posts, #todo {
+  margin-bottom: 20px;
+}
+
+.post-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.post-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.post-card p {
+  font-size: 14px;
+}
+
+.todo-item {
+  border: 1px solid #ccc;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.todo-completed {
+  background-color: #e6ffe6;
+}
+
+.status-badge {
+  font-size: 12px;
+  margin-left: 10px;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}

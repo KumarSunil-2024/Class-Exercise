@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="school_2.css">
+</head>
+<body>
+    <header class="header">
+        <img src="images/logo.jpg.png" alt="School Logo">
+        <h1>Spring Flower School</h1>
+        <nav class="menu">
+            <button onclick="goHome()">Home</button>
+            <button>Student Profile</button>
+            <button onclick="showTimetable()">Time Table</button>
+        </nav>
+    </header>
+
+    <section class="container" id="homeSection">
+        <h1>Welcome to Student Management System</h1>
+    </section>
+    <section>
+        <div class="card" id="studentCard">
+            <div class="student-image">
+                <img src="images/student.webp" alt="student">
+            </div>
+            <div class="student-info">
+                <h2>Student Information</h2>
+                <p><strong>Name:</strong> John Cena</p>
+                <p><strong>Class:</strong> 10th Grade</p>
+                <p><strong>Roll No:</strong> 23</p>
+                <p><strong>Email:</strong> john@example.com</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="time-table" id="timetables" style="display:none;">
+        <h2>Student Time Table</h2>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+            </tr>
+            <tr>
+                <td>Monday</td>
+                <td>Math</td>
+                <td>Science</td>
+                <td>English</td>
+                <td>Chemistry</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Python</td>
+                <td>Java</td>
+                <td>Devops</td>
+                <td>AWS</td>
+            </tr>
+        </table>
+    </section>
+
+    <script>
+        function showTimetable() {
+            document.getElementById("timetables").style.display = "block";
+            document.getElementById("homeSection").style.display = "none";
+        }
+
+        function goHome() {
+            document.getElementById("timetables").style.display = "none";
+            document.getElementById("homeSection").style.display = "block";
+        }
+    </script>
+</body>
+</html>

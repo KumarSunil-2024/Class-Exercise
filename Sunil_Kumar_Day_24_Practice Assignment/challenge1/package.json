@@ -1,0 +1,14 @@
+{
+  "scripts": {
+    "test": "mocha",
+    "coverage": "nyc mocha"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.6",
+    "nyc": "^18.0.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

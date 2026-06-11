@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6a1124b59225fe239a4b2a49"
+  },
+  "username": "sunil",
+  "email": "sunil@example.com",
+  "passwordHash": "$2b$12$exampleHash",
+  "role": "customer",
+  "isVerified": true
+},
+{
+  "_id": {
+    "$oid": "6a1124c69225fe239a4b2a4b"
+  },
+  "username": "adminuser",
+  "email": "admin@retailstore.com",
+  "passwordHash": "$2b$12$adminHash",
+  "role": "admin",
+  "isVerified": true
+}]

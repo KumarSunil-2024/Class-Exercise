@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "6a11246e9225fe239a4b2a42"
+  },
+  "name": "Apple iPhone 15",
+  "category": "Electronics",
+  "brand": "Apple",
+  "price": 799.99,
+  "stock": 120,
+  "specifications": {
+    "storage": "128GB",
+    "color": "Black",
+    "screenSize": "6.1 inch"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1124809225fe239a4b2a44"
+  },
+  "name": "Samsung Galaxy S24",
+  "category": "Electronics",
+  "brand": "Samsung",
+  "price": 899.99,
+  "stock": 75,
+  "specifications": {
+    "storage": "256GB",
+    "color": "Blue",
+    "battery": "5000mAh"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1124939225fe239a4b2a46"
+  },
+  "name": "Men's Cotton T-Shirt",
+  "category": "Clothing",
+  "brand": "Nike",
+  "price": 29.99,
+  "stock": 300,
+  "specifications": {
+    "size": "L",
+    "color": "White",
+    "material": "100% Cotton"
+  }
+}]

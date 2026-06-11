@@ -1,0 +1,64 @@
+[{
+  "_id": 101,
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "genre": "Fantasy",
+  "publicationYear": 1997,
+  "authorId": 1,
+  "ratings": [
+    {
+      "user": "Rahul Sharma",
+      "score": 5,
+      "comment": "Amazing book"
+    }
+  ]
+},
+{
+  "_id": 102,
+  "title": "Foundation",
+  "genre": "Science Fiction",
+  "publicationYear": 1951,
+  "authorId": 2,
+  "ratings": [
+    {
+      "user": "Amit Kumar",
+      "score": 5,
+      "comment": "Classic Sci-Fi"
+    }
+  ]
+},
+{
+  "_id": 103,
+  "title": "I, Robot",
+  "genre": "Science Fiction",
+  "publicationYear": 1950,
+  "authorId": 2,
+  "ratings": [
+    {
+      "user": "Rahul Sharma",
+      "score": 4,
+      "comment": "Great robots story"
+    }
+  ]
+},
+{
+  "_id": 104,
+  "title": "A Game of Thrones",
+  "genre": "Fantasy",
+  "publicationYear": 1996,
+  "authorId": 3,
+  "ratings": [
+    {
+      "user": "Priya Singh",
+      "score": 5,
+      "comment": "Epic fantasy"
+    }
+  ]
+},
+{
+  "_id": 105,
+  "title": "Future World",
+  "genre": "Science Fiction",
+  "publicationYear": 2020,
+  "authorId": 2,
+  "ratings": []
+}]

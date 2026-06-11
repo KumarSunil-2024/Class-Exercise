@@ -1,0 +1,36 @@
+[{
+  "_id": 101,
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "genre": "Fantasy",
+  "publicationYear": 1997,
+  "authorId": 1,
+  "ratings": [
+    {
+      "user": "Rahul Sharma",
+      "score": 5,
+      "comment": "Amazing book"
+    }
+  ]
+},
+{
+  "_id": 102,
+  "title": "Foundation",
+  "genre": "Science Fiction",
+  "publicationYear": 1952,
+  "authorId": 2,
+  "ratings": [
+    {
+      "user": "Amit Kumar",
+      "score": 5,
+      "comment": "Classic Sci-Fi"
+    }
+  ]
+},
+{
+  "_id": 106,
+  "title": "The Caves of Steel",
+  "genre": "Science Fiction",
+  "publicationYear": 1953,
+  "authorId": 2,
+  "ratings": []
+}]

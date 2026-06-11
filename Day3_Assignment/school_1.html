@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="school_1.css">
+</head>
+<body>
+    <header class="header">
+        <img src="images/logo.jpg.png" alt="School Logo">
+        <h1>Spring Flower School</h1>
+        <nav class="menu">
+            <button>Home</button>
+            <button onclick="showProfile()">Student Profile</button>
+            <p><strong>Click on Student Profile</strong></p>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h1>Welcome to Student Management System</h1>
+        <p>Click on Student Profile to view your details.</p>
+    </section>
+
+    <section>
+        <div class="card" id="studentCard" style="display:none;">
+            <div class="student-image">
+                <img src="images/student.webp" alt="student">
+            </div>
+            <div class="student-info">
+                <h2>Student Information</h2>
+                <p><strong>Name:</strong> John Cena</p>
+                <p><strong>Class:</strong> 10th Grade</p>
+                <p><strong>Roll No:</strong> 23</p>
+                <p><strong>Email:</strong> john@example.com</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function showProfile() {
+            document.getElementById("studentCard").style.display = "flex";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+1. Books published after 2015
+{
+  "publicationYear": {
+    "$gt": 2015
+  }
+}
+
+2. Authors who wrote Fantasy books
+[
+  {
+    "$match": {
+      "genre": "Fantasy"
+    }
+  },
+  {
+    "$lookup": {
+      "from": "Authors",
+      "localField": "authorId",
+      "foreignField": "_id",
+      "as": "authorDetails"
+    }
+  }
+]
+
+3. Users joined within last 6 months
+{
+  "joinDate": {
+    "$gte": {
+      "$date": "2025-12-01T00:00:00Z"
+    }
+  }
+}
+
+4. Books with average rating > 4
+[
+  {
+    "$addFields": {
+      "avgRating": {
+        "$avg": "$ratings.score"
+      }
+    }
+  },
+  {
+    "$match": {
+      "avgRating": {
+        "$gt": 4
+      }
+    }
+  }
+]

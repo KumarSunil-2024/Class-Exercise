@@ -1,0 +1,26 @@
+{
+  "books": [
+    { "id": 1, "title": "Programming in C++", "author": "Dennis Ritchie" },
+    { "id": 2, "title": "The Pragmatic Programmer", "author": "Andrew Hunt" },
+    { "id": 3, "title": "Data Science from Scratch", "author": "Joel Grus" },
+    { "id": 4, "title": "Python Crash Course", "author": "Eric Matthes" },
+    { "id": 5, "title": "Learning Java", "author": "Patrick Niemeyer" },
+    { "id": 6, "title": "Eloquent JavaScript", "author": "Marijn Haverbeke" },
+    { "id": 7, "title": "You Don’t Know JS", "author": "Kyle Simpson" },
+    {
+      "id": 8,
+      "title": "Hands-On Machine Learning",
+      "author": "Aurélien Géron"
+    },
+    {
+      "id": 9,
+      "title": "Artificial Intelligence Basics",
+      "author": "Tom Taulli"
+    },
+    {
+      "id": 10,
+      "title": "Introduction to Algorithms",
+      "author": "Thomas H. Cormen"
+    }
+  ]
+}

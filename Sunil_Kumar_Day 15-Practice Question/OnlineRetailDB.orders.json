@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "6a1124eb9225fe239a4b2a4e"
+  },
+  "userId": "sunil",
+  "orderDate": "2026-05-22",
+  "status": "Processing",
+  "products": [
+    {
+      "productName": "Men's Cotton T-Shirt",
+      "quantity": 2,
+      "unitPrice": 29.99
+    }
+  ],
+  "totalCost": 59.98
+}]

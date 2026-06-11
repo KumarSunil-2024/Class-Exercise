@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css">
+    <title>Activity</title>
+  </head>
+  <body>
+    <h2>Monthly Activities</h2>
+
+    <div class="act">
+        <select onchange="show(this.value)">
+      <option value="All">All</option>
+      <option value="JavaScript">JavaScript</option>
+      <option value="Java">Java</option>
+      <option value="Python">Python</option>
+      <option value="React">React JS</option>
+    </select>
+    </div>
+
+    <ul id="list"></ul>
+  </body>
+  <script src="script.js"></script>
+</html>
